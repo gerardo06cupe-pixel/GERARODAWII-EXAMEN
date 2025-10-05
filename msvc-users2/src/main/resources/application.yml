@@ -1,0 +1,9 @@
+server:
+  port: 8003 
+
+spring:
+  application:
+    name: msvc-users
+
+info:
+  port: ${server.port}

@@ -1,0 +1,18 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: msvc-clients
+  cloud:
+    loadbalancer:
+      ribbon:
+        enabled: false
+    compatibility-verifier:
+      enabled: false
+msvc:
+  users:
+    urls:
+      - http://localhost:8001
+      - http://localhost:8003
+
